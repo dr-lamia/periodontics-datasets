@@ -1,11 +1,11 @@
 # Additional leads, related resources and gaps
 
-These entries are **not counted in the 30-record catalogue**. Some are supplementary-only, unconfirmed releases, general-purpose resources or paper-level leads. Do not treat them as ready-to-train datasets.
+These leads are not counted as separate catalogue records unless explicitly promoted. Some are supplementary-only, unconfirmed releases, general-purpose resources or paper-level leads. Do not treat them as ready-to-train datasets.
 
 | Lead | Source | What remains to verify |
 |---|---|---|
 | SDPSeg stained plaque segmentation: 565 scanner and 1,304 camera images described | https://github.com/anaanaa/SDPSeg-dataset | README still says dataset will come soon; download release unconfirmed |
-| Root-coverage prediction from intraoral photographs (Sun et al., 2025) | https://pmc.ncbi.nlm.nih.gov/articles/PMC12699937/ | Data availability and access route not established |
+| Root-coverage prediction from intraoral photographs (Sun et al., 2025) | https://pmc.ncbi.nlm.nih.gov/articles/PMC12699937/ | Promoted to IMG09 on 2026-12-03; author request confirmed; do not count twice |
 | GEO GSE223328, GSE223924, GSE243173, GSE273165, GSE27993 | https://pmc.ncbi.nlm.nih.gov/articles/PMC12666856/ | Primary accession metadata and subject overlap need verification; paper reports these additional expression cohorts |
 | Pooled periodontal oral metagenomics | https://pmc.ncbi.nlm.nih.gov/articles/PMC11575188/ | Retrieve constituent accessions and avoid counting pooled samples as a new independent cohort |
 | Macrophage-associated periodontitis biomarkers | https://data.mendeley.com/datasets/sgszyym28d | Deposit describes supplementary tables, not a confirmed raw multi-omics cohort |
@@ -51,3 +51,8 @@ Continue searching for paired pre/post periodontal surgery photographs, recessio
 - [Hypoxia/DMOG gingiva-derived mesenchymal stromal cell raw data](https://zenodo.org/records/23919304): candidate experimental gingival biology dataset; verify file contents, sample provenance and rights before promotion.
 - [Gingival thickness and response to non-surgical periodontal therapy](https://figshare.com/articles/dataset/_b_Association_of_Gingival_Thickness_with_Stage-Specific_Response_to_Non-Surgical_Periodontal_Therapy_b_/34886751): Figshare candidate; determine whether actual patient-level outcomes or only supplementary figure/table material are deposited.
 - [Multi-omics fibroblast supplementary table](https://frontiersin.figshare.com/articles/dataset/Table_1_Multi-omics_characterization_of_fibroblast_subpopulations_involved_in_osteogenic_differentiation_in_periodontitis_xlsx/34920597): publisher supplemental table only until original study data accessions are confirmed; do not count as independent transcriptomic cohort.
+
+## 3 December 2026 — additional leads
+
+- [BinaModel](https://github.com/BinaDental/BinaModel): pipeline reports merged recession class of approximately 1,961 images; source datasets are gitignored, include team-owned and third-party data, and may overlap other sources. Do not count the merged class as a separate downloadable cohort. Investigate original Roboflow sources `cards-fhyat/spot-yfdxr` and `bibbbs/gum-detection-merged-dataset-2` separately for rights and duplicates.
+- [NCT07693322](https://clinicaltrials.gov/study/NCT07693322) and [NCT07775365](https://clinicaltrials.gov/study/NCT07775365): potential gingival recession/root-coverage collaboration leads from earlier discovery. Current registry details and dataset availability not independently established in this check; not training datasets.

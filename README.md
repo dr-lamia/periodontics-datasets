@@ -2,7 +2,7 @@
 
 A curated catalogue of publicly discoverable datasets for periodontal research and AI.
 
-**Last reviewed: 3 November 2026.** The catalogue contains **31 records**, including six NHANES cycles. Records are not necessarily independent cohorts. It is a broad, expandable catalogue, **not a claim that every existing dataset has been found**.
+**Last reviewed: 3 December 2026.** The catalogue contains **39 records**, including six NHANES cycles. Records are not necessarily independent cohorts. It is a broad, expandable catalogue, **not a claim that every existing dataset has been found**.
 
 This repository contains source links and metadata, not patient files. Download from the original providers. Public descriptions, open files, and unrestricted reuse are different things. File contents and download integrity have not yet been audited.
 
@@ -27,6 +27,14 @@ Browse the tables below or download [CSV](data/datasets.csv) / [JSON](data/datas
 | Gingivitis image captioning | 1096 images | Gingivitis labels and three captions per image | Public download listed | CC BY 4.0 | [Record](https://data.mendeley.com/datasets/3253gj88rr/1) |
 | MIO v2 | 765 images | Healthy; gingivitis; periodontitis | Open files | Not established from retrieved metadata | [Record](https://zenodo.org/records/22047269) |
 | Orthodontic dental plaque multimodal dataset (two parts) | 148 patients; >10000 images including augmentation | Four plaque severity labels; clinical bleeding and hygiene records | Public download listed | CC BY 4.0 | [Record](https://data.mendeley.com/datasets/g8yhdvgjy2/3) |
+
+| GingivitisSeg | 961 images (672 train; 144 validation; 145 test) | Pixel-level gingival inflammation masks | Public release reported by preprint; direct repository/download not verified | Dataset licence not independently verified | [Record](https://github.com/zeynepozdemir/GingivitisSeg) |
+| Gum recession (Azureen Naja) | Not independently established | Recession object detection | Public project indexed; direct page inaccessible during review | Not independently verified | [Record](https://universe.roboflow.com/azureen-naja/gum-recession) |
+| Receding-gum (masood) | 100 images | Receding-gum object detection | Public Roboflow project indexed | CC BY 4.0 displayed; underlying rights not audited | [Record](https://universe.roboflow.com/masood/receding-gum) |
+| Gum diseases (dental) | 197 images; 11 versions | Instance segmentation: healthy, gingivitis, gum-diseases, periodontitis | Public Roboflow project | CC BY 4.0 displayed; underlying rights not audited | [Record](https://universe.roboflow.com/dental-z05ko/gum-diseases) |
+| FDTooth v1.0.0 | 241 patients; 241 photographs and 241 CBCT scans | Anterior tooth fenestration/dehiscence/normal; tooth-level CSV and bounding boxes | PhysioNet credentialed access; training and DUA required | PhysioNet Credentialed Health Data License 1.5.0 | [Record](https://physionet.org/content/fdtooth/1.0.0/) |
+| Root-coverage prediction photographs (Sun et al., 2025) | 408 model-development photographs (963 teeth); 50 six-month postoperative photographs (114 teeth) | CEJ, papilla zeniths, contact points, CEJ point angles; postoperative gingival margin comparison | Corresponding author on reasonable request; no public download | No dataset licence established; obtain permission | [Record](https://doi.org/10.1186/s12903-025-07250-1) |
+| MouthCare intraoral evaluation sample | 480 images from 80 patients (provider-reported sample) | Intraoral annotations and segmentation masks; COCO export described | Sample advertised; access conditions and full dataset require provider confirmation | Not independently verified | [Record](https://huggingface.co/datasets/MouthCare/intraoral-sample) |
 
 ## Radiographs and bone loss
 
@@ -107,3 +115,7 @@ Contributions: follow [CONTRIBUTING.md](CONTRIBUTING.md). Updates require source
 ### 10 November 2026 — therapy-resistant periodontitis multi-omics
 
 - **Zenodo v2 [10.5281/zenodo.21648577](https://zenodo.org/records/21648577)**: added OMI08, four openly listed XLSX files (58.1 MB) covering gene-expression FPKM, metabolite intensities, ELISA and qPCR in therapy-resistant periodontitis. The record is source-checked, but patient/donor counts and patient-level identifiers are **unverified**; its displayed licence field is blank, so download availability is not treated as unrestricted reuse. The earlier version is not a separate cohort. **Dedicated catalogue: 32 metadata records** (not 32 independent patient cohorts).
+
+### 3 December 2026 — photographic and root-coverage resources
+
+Seven metadata records (IMG04–IMG10) added; total **39**. GingivitisSeg partly reuses IMG01; Roboflow sources may overlap and are not clinically validated. Sun et al. is author-request only, FDTooth credentialed, and MouthCare access is not independently confirmed. No data files downloaded. See the search log and additional leads for verification limits.
