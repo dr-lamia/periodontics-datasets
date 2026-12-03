@@ -10,6 +10,8 @@ This repository contains source links and metadata, not patient files. Download 
 
 - **Images and text:** Gingivitis image-captioning dataset (1,096 images).
 - **Photographic classification:** MIO (765 images).
+- **Gingival recession and root coverage:** two recession detection projects and the author-request surgical outcome dataset.
+- **Periodontal anatomy:** FDTooth photographic and CBCT resource (credentialed access).
 - **Plaque and clinical records:** two-part orthodontic plaque dataset (148 patients; augmented images included).
 - **Bone-loss landmarks:** perio-KPT; access is restricted.
 - **Population data:** NHANES periodontal cycles.
@@ -27,14 +29,23 @@ Browse the tables below or download [CSV](data/datasets.csv) / [JSON](data/datas
 | Gingivitis image captioning | 1096 images | Gingivitis labels and three captions per image | Public download listed | CC BY 4.0 | [Record](https://data.mendeley.com/datasets/3253gj88rr/1) |
 | MIO v2 | 765 images | Healthy; gingivitis; periodontitis | Open files | Not established from retrieved metadata | [Record](https://zenodo.org/records/22047269) |
 | Orthodontic dental plaque multimodal dataset (two parts) | 148 patients; >10000 images including augmentation | Four plaque severity labels; clinical bleeding and hygiene records | Public download listed | CC BY 4.0 | [Record](https://data.mendeley.com/datasets/g8yhdvgjy2/3) |
-
 | GingivitisSeg | 961 images (672 train; 144 validation; 145 test) | Pixel-level gingival inflammation masks | Public release reported by preprint; direct repository/download not verified | Dataset licence not independently verified | [Record](https://github.com/zeynepozdemir/GingivitisSeg) |
+| Gum diseases (dental) | 197 images; 11 versions | Instance segmentation: healthy, gingivitis, gum-diseases, periodontitis | Public Roboflow project | CC BY 4.0 displayed; underlying rights not audited | [Record](https://universe.roboflow.com/dental-z05ko/gum-diseases) |
+| MouthCare intraoral evaluation sample | 480 images from 80 patients (provider-reported sample) | Intraoral annotations and segmentation masks; COCO export described | Sample advertised; access conditions and full dataset require provider confirmation | Not independently verified | [Record](https://huggingface.co/datasets/MouthCare/intraoral-sample) |
+
+## Gingival recession and root coverage
+
+| Dataset | Size reported | Contents | Access | Terms | Source |
+|---|---|---|---|---|---|
 | Gum recession (Azureen Naja) | Not independently established | Recession object detection | Public project indexed; direct page inaccessible during review | Not independently verified | [Record](https://universe.roboflow.com/azureen-naja/gum-recession) |
 | Receding-gum (masood) | 100 images | Receding-gum object detection | Public Roboflow project indexed | CC BY 4.0 displayed; underlying rights not audited | [Record](https://universe.roboflow.com/masood/receding-gum) |
-| Gum diseases (dental) | 197 images; 11 versions | Instance segmentation: healthy, gingivitis, gum-diseases, periodontitis | Public Roboflow project | CC BY 4.0 displayed; underlying rights not audited | [Record](https://universe.roboflow.com/dental-z05ko/gum-diseases) |
-| FDTooth v1.0.0 | 241 patients; 241 photographs and 241 CBCT scans | Anterior tooth fenestration/dehiscence/normal; tooth-level CSV and bounding boxes | PhysioNet credentialed access; training and DUA required | PhysioNet Credentialed Health Data License 1.5.0 | [Record](https://physionet.org/content/fdtooth/1.0.0/) |
 | Root-coverage prediction photographs (Sun et al., 2025) | 408 model-development photographs (963 teeth); 50 six-month postoperative photographs (114 teeth) | CEJ, papilla zeniths, contact points, CEJ point angles; postoperative gingival margin comparison | Corresponding author on reasonable request; no public download | No dataset licence established; obtain permission | [Record](https://doi.org/10.1186/s12903-025-07250-1) |
-| MouthCare intraoral evaluation sample | 480 images from 80 patients (provider-reported sample) | Intraoral annotations and segmentation masks; COCO export described | Sample advertised; access conditions and full dataset require provider confirmation | Not independently verified | [Record](https://huggingface.co/datasets/MouthCare/intraoral-sample) |
+
+## Periodontal anatomy and multimodal imaging
+
+| Dataset | Size reported | Contents | Access | Terms | Source |
+|---|---|---|---|---|---|
+| FDTooth v1.0.0 | 241 patients; 241 photographs and 241 CBCT scans | Anterior tooth fenestration/dehiscence/normal; tooth-level CSV and bounding boxes | PhysioNet credentialed access; training and DUA required | PhysioNet Credentialed Health Data License 1.5.0 | [Record](https://physionet.org/content/fdtooth/1.0.0/) |
 
 ## Radiographs and bone loss
 

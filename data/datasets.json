@@ -464,7 +464,7 @@
   {
     "id": "IMG05",
     "name": "Gum recession (Azureen Naja)",
-    "category": "Photographs and multimodal",
+    "category": "Gingival recession and root coverage",
     "size": "Not independently established",
     "labels": "Recession object detection",
     "access": "Public project indexed; direct page inaccessible during review",
@@ -478,7 +478,7 @@
   {
     "id": "IMG06",
     "name": "Receding-gum (masood)",
-    "category": "Photographs and multimodal",
+    "category": "Gingival recession and root coverage",
     "size": "100 images",
     "labels": "Receding-gum object detection",
     "access": "Public Roboflow project indexed",
@@ -506,7 +506,7 @@
   {
     "id": "IMG08",
     "name": "FDTooth v1.0.0",
-    "category": "Photographs and multimodal",
+    "category": "Periodontal anatomy and multimodal imaging",
     "size": "241 patients; 241 photographs and 241 CBCT scans",
     "labels": "Anterior tooth fenestration/dehiscence/normal; tooth-level CSV and bounding boxes",
     "access": "PhysioNet credentialed access; training and DUA required",
@@ -520,7 +520,7 @@
   {
     "id": "IMG09",
     "name": "Root-coverage prediction photographs (Sun et al., 2025)",
-    "category": "Photographs and multimodal",
+    "category": "Gingival recession and root coverage",
     "size": "408 model-development photographs (963 teeth); 50 six-month postoperative photographs (114 teeth)",
     "labels": "CEJ, papilla zeniths, contact points, CEJ point angles; postoperative gingival margin comparison",
     "access": "Corresponding author on reasonable request; no public download",
