@@ -68,3 +68,10 @@ Compared all 32 existing JSON entries and README/CSV/lead records with recent ph
 ### Catalogue formatting correction — 3 December 2026
 
 Rebuilt the photographic tables with contiguous Markdown rows and matching headers. Grouped IMG05, IMG06 and IMG09 under Gingival recession and root coverage; IMG08 under Periodontal anatomy and multimodal imaging; IMG04, IMG07 and IMG10 remain under Photographs and multimodal. Updated CSV and JSON categories to match. All 39 record IDs and access/rights metadata preserved; no new source verification or downloads performed.
+
+## Correction: 9 December 2026 — MIO licence verification
+
+- Rechecked the primary [MIO v2 Zenodo record](https://zenodo.org/records/22047269): the Rights section explicitly states **Creative Commons Attribution 4.0 International (CC BY 4.0)**. This corrects the earlier unconfirmed licence text in `data/datasets.csv`, `data/datasets.json` and `README.md`.
+- The v2 deposit lists 765 intraoral photographs as three openly accessible ZIP archives. Prior versions (including the formerly restricted release) represent the same underlying dataset and are **not** added as independent cohorts.
+- No images were downloaded and patient-level identifiers, actual download integrity and independent consent/reuse implications have not been audited. This was a metadata correction, **not a new dataset**.
+- CSV and JSON both retain **39 records**; the general hub cross-link was also reviewed and corrected from 32 to 39 without adding these as new independent hub rows.
