@@ -2,7 +2,7 @@
 
 A curated catalogue of publicly discoverable datasets for periodontal research and AI.
 
-**Last reviewed: 3 December 2026.** The catalogue contains **39 records**, including six NHANES cycles. Records are not necessarily independent cohorts. It is a broad, expandable catalogue, **not a claim that every existing dataset has been found**.
+**Last reviewed: 9 December 2026 (licence and catalogue cross-reference).** The catalogue contains **39 records**, including six NHANES cycles. Records are not necessarily independent cohorts. It is a broad, expandable catalogue, **not a claim that every existing dataset has been found**.
 
 This repository contains source links and metadata, not patient files. Download from the original providers. Public descriptions, open files, and unrestricted reuse are different things. File contents and download integrity have not yet been audited.
 
@@ -27,7 +27,7 @@ Browse the tables below or download [CSV](data/datasets.csv) / [JSON](data/datas
 | Dataset | Size reported | Contents | Access | Terms | Source |
 |---|---|---|---|---|---|
 | Gingivitis image captioning | 1096 images | Gingivitis labels and three captions per image | Public download listed | CC BY 4.0 | [Record](https://data.mendeley.com/datasets/3253gj88rr/1) |
-| MIO v2 | 765 images | Healthy; gingivitis; periodontitis | Open files | Not established from retrieved metadata | [Record](https://zenodo.org/records/22047269) |
+| MIO v2 | 765 images | Healthy; gingivitis; periodontitis | Open files | CC BY 4.0 (Zenodo v2 Rights, checked 2026-12-09) | [Record](https://zenodo.org/records/22047269) |
 | Orthodontic dental plaque multimodal dataset (two parts) | 148 patients; >10000 images including augmentation | Four plaque severity labels; clinical bleeding and hygiene records | Public download listed | CC BY 4.0 | [Record](https://data.mendeley.com/datasets/g8yhdvgjy2/3) |
 | GingivitisSeg | 961 images (672 train; 144 validation; 145 test) | Pixel-level gingival inflammation masks | Public release reported by preprint; direct repository/download not verified | Dataset licence not independently verified | [Record](https://github.com/zeynepozdemir/GingivitisSeg) |
 | Gum diseases (dental) | 197 images; 11 versions | Instance segmentation: healthy, gingivitis, gum-diseases, periodontitis | Public Roboflow project | CC BY 4.0 displayed; underlying rights not audited | [Record](https://universe.roboflow.com/dental-z05ko/gum-diseases) |
