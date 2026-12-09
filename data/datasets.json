@@ -20,12 +20,12 @@
     "size": "765 images",
     "labels": "Healthy; gingivitis; periodontitis",
     "access": "Open files",
-    "license": "Not established from retrieved metadata",
+    "license": "CC BY 4.0",
     "source_url": "https://zenodo.org/records/22047269",
     "notes": "Older records are versions of the same cohort; do not count separately. About 2.6 GB.",
     "related_url": "",
-    "checked_on": "2026-10-26",
-    "verification": "Source metadata reviewed; files not downloaded"
+    "checked_on": "2026-12-09",
+    "verification": "Zenodo v2 Rights explicitly lists Creative Commons Attribution 4.0 International (checked 2026-12-09). Files and patient-level identifiers not independently audited."
   },
   {
     "id": "IMG03",
